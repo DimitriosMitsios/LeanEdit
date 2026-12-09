@@ -47,7 +47,7 @@ Generated files, external runtime dependencies and preserved history are separat
 | `SRC/LEAN/SPEC/SECONDARY_SPECS/` | Supporting contracts and shared vocabulary, grouped into the same four categories |
 | `SRC/LEAN/PROOF/` | Proofs and proof-only lemmas; imports SPEC and CODE |
 | `SRC/NATIVE/` | C bridge and vendored Tcl headers/license notices |
-| `SRC/TCL/` | Widget/clipboard policy and its tests |
+| `SRC/LEAN/TCL/` | Widget/clipboard policy and its tests |
 | `SRC/BUILD/` | Build, verification and test scripts |
 | `SRC/LAUNCH/`, `SRC/ASSETS/` | Launchers and icon source |
 | `SRC/DOC/` | Manual source and supplementary documentation |
