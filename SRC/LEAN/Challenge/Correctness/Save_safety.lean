@@ -4,7 +4,7 @@ import Challenge.Definitions.SPEC_SPECS_FOR_HUMANS_Correctness_SaveSafety
 section
 namespace LeanEditProofs
 open LeanEditSpec (expectedBytes saveConflict )
-/-- TODO: say in plain English what this theorem guarantees (the certificate shows it). -/
+/-- For a new document with no recorded original file, a destination at its own file location where no file exists passes the save-conflict check. Explicit replacement permission passes that check at any destination. Neither guarantees a successful save: size limits and file-access checks may still fail. -/
 theorem save_conflict_admission : LeanEditSpec.save_conflict_admission := sorry
 end LeanEditProofs
 end
