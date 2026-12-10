@@ -1,3 +1,5 @@
+import Init.Data.ByteArray.Lemmas
+import Init.Data.String.Lemmas
 import Challenge.Definitions.SPEC_SECONDARY_SPECS_Stability_Resources
 
 -- statement from "PROOF/Resources.lean:45-49"

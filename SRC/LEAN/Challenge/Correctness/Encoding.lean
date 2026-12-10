@@ -1,3 +1,5 @@
+import Init.Data.ByteArray.Lemmas
+import Init.Data.String.Lemmas
 import Challenge.Definitions.SPEC_SECONDARY_SPECS_Correctness_Encoding
 
 -- statement from "PROOF/Encoding.lean:25-29"

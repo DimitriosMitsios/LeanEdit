@@ -1,3 +1,5 @@
+import Init.Data.ByteArray.Lemmas
+import Init.Data.String.Lemmas
 import Challenge.Definitions.SPEC_SECONDARY_SPECS_Correctness_FileIntegrity
 
 -- statement from "PROOF/FileIntegrity.lean:118-121"

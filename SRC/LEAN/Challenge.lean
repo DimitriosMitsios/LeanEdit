@@ -11,3 +11,4 @@ import Challenge.Correctness.Preserving_file_contents
 import Challenge.Correctness.Privacy
 import Challenge.Correctness.Resources
 import Challenge.Correctness.Save_safety
+import Challenge.Correctness.Word_navigation

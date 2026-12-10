@@ -1,3 +1,11 @@
+import Std
+import Init.Data.ByteArray.Lemmas
+
+-- copied from "CODE/LeanEdit.lean:15-15"
+section
+@[extern "editor_is_word"] opaque isWordChar (codepoint : UInt32) : Bool
+end
+
 -- copied from "CODE/LeanEdit.lean:18-18"
 section
 def maxFileBytes : Nat := 16 * 1024 * 1024
@@ -209,6 +217,24 @@ def prepareSave (doc : Document) (text path : String) : Except String (ByteArray
   | .ok saved =>
     if saved.text = text then .ok (bytes, saved)
     else .error "Saving would change the text when reopened (a leading BOM or carriage return). Nothing was written."
+end
+
+-- copied from "CODE/LeanEdit.lean:269-276"
+section
+def wordBoundaryBy (isWord : Char → Bool) (text : String) (offset : Nat)
+    (forward : Bool) : Nat :=
+  let chars := text.toList
+  let start := min offset chars.length
+  if forward then
+    chars.length - (((chars.drop start).dropWhile isWord).dropWhile (fun c => !isWord c)).length
+  else
+    (((chars.take start).reverse.dropWhile (fun c => !isWord c)).dropWhile isWord).length
+end
+
+-- copied from "CODE/LeanEdit.lean:278-279"
+section
+def wordBoundary (text : String) (offset : Nat) (forward := false) : Nat :=
+  wordBoundaryBy (fun c => isWordChar c.val) text offset forward
 end
 
 -- copied from "CODE/LeanEdit.lean:281-285"

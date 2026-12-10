@@ -1,3 +1,5 @@
+import Init.Data.ByteArray.Lemmas
+import Init.Data.String.Lemmas
 import Challenge.Definitions.SPEC_SPECS_FOR_HUMANS_Privacy_FilePrivacy
 
 -- statement from "PROOF/FilePrivacy.lean:86-88"

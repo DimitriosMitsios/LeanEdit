@@ -1,3 +1,5 @@
+import Init.Data.ByteArray.Lemmas
+import Init.Data.String.Lemmas
 import Challenge.Definitions.SPEC_SECONDARY_SPECS_Privacy_Clipboard
 import Challenge.Definitions.SPEC_SECONDARY_SPECS_Security_ExportPolicy
 
